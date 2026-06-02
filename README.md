@@ -4,7 +4,6 @@
 
 ### Ship awwwards-grade, immersive animated websites in React and Next.js, with motion that looks hand-built by a studio, never generic.
 
-[![npm](https://img.shields.io/npm/v/antislopui?color=0a0a0a&label=npm)](https://www.npmjs.com/package/antislopui)
 [![license](https://img.shields.io/badge/license-MIT-0a0a0a)](./LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-5b46f5)](https://code.claude.com/docs/en/plugin-marketplaces)
 [![by](https://img.shields.io/badge/by-Ade%20Febrian-ff5c2b)](https://github.com/Adefebrian)
