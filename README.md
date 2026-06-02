@@ -67,7 +67,7 @@ Near-black and off-white with one acid-green accent. Honor reduced motion.
 ```
 
 ```text
-Give me an awwwards Site of the Day feel for a coffee brand: a scroll-driven
+Give me an awwwards Site of the Day feel for a coffee brand using AntiSlopUI: a scroll-driven
 hero video pinned for one viewport, converging two-image parallax in the
 about section, a theme that shifts per section, and a marquee with massive
 display type. Keep it to three signature moves, everything else quiet.
