@@ -195,7 +195,7 @@ See [PUBLISH.md](./PUBLISH.md) for releasing to GitHub, the Claude Code marketpl
 ## Credits
 
 **AntiSlopUI** by **brian (Ade Febrian)**.
-GitHub [@Adefebrian](https://github.com/Adefebrian) | Instagram [@artificalbrian](https://www.instagram.com/artificalbrian/)
+GitHub [@Adefebrian](https://github.com/Adefebrian) | Instagram [@artificial.brian](https://www.instagram.com/artificial.brian/)
 
 Built from primary documentation and real awwwards source for zero-hallucination accuracy.
 
