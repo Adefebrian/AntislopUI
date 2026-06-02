@@ -8,7 +8,7 @@
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-5b46f5)](https://code.claude.com/docs/en/plugin-marketplaces)
 [![by](https://img.shields.io/badge/by-Ade%20Febrian-ff5c2b)](https://github.com/Adefebrian)
 
-A Claude Code and Cowork plugin: **one powerful skill plus an eight-agent studio team**, grounded in the real docs for GSAP, Lenis, Motion (Framer Motion), Anime.js, and ZProximity, and in the source of 14 awwwards-style builds. Zero invented APIs.
+A Claude Code and Cowork plugin: **one powerful skill, four slash commands, and an eight-agent studio team**, grounded in the real docs for GSAP, Lenis, Motion (Framer Motion), Anime.js, and ZProximity, and in the source of 14 awwwards-style builds. Zero invented APIs.
 
 </div>
 
@@ -53,27 +53,161 @@ Download the packaged plugin and press Save plugin on the card. The skill trigge
 
 ---
 
+## Slash commands (Claude Code)
+
+Once installed, AntiSlopUI adds four commands, namespaced under the plugin. Use them to go from idea to shipped, or to modernize what you already have.
+
+**Build a new site from scratch: define, then plan, then build.**
+
+```text
+/antislopui:define an immersive portfolio for a 3D motion designer, dark and bold, one signature WebGL moment
+/antislopui:plan
+/antislopui:build
+```
+
+- `/antislopui:define <description>` locks the concept, palette, type, and the 2 to 3 signature moves.
+- `/antislopui:plan` turns the brief into an ordered build plan with a delegation map for the agent team.
+- `/antislopui:build` executes the whole build with the studio team and a QA gate.
+
+**Redesign and modernize an existing project.**
+
+```text
+/antislopui:redesign ./my-next-app  raise it to awwwards-grade without changing the content
+```
+
+`/antislopui:redesign <path or description>` explores the codebase, runs an anti-slop critique, proposes a modernization plan, and implements it incrementally while preserving your content and framework.
+
+**Ad-hoc, call the skill directly.**
+
+```text
+/antislopui:antislopui add a mask-line hero reveal and a scroll-driven video to this page
+```
+
+---
+
 ## Prompt playbook
 
-Copy, paste, adapt. The more concrete you are about palette, type, and the signature moves, the better the result.
+Copy, paste, adapt. The more concrete you are about palette, type, and the signature moves, the better the result. Each prompt names AntiSlopUI so the skill engages.
 
-**One-shot site builds**
+### One-shot builds by design concept
 
-```text
-Build an immersive agency landing page with AntiSlopUI: a counter preloader,
-a mask-line SplitText hero reveal, Lenis smooth scroll, a pinned horizontal
-project gallery, a custom magnetic cursor, and a scribble page transition.
-Near-black and off-white with one acid-green accent. Honor reduced motion.
-```
+**Neo-brutalist agency**
 
 ```text
-Give me an awwwards Site of the Day feel for a coffee brand using AntiSlopUI: a scroll-driven
-hero video pinned for one viewport, converging two-image parallax in the
-about section, a theme that shifts per section, and a marquee with massive
-display type. Keep it to three signature moves, everything else quiet.
+Build a neo-brutalist agency site with AntiSlopUI. Raw oversized grotesk type,
+hard 2px borders, zero rounded corners, off-white #f5f5f0 on near-black #0e0e10
+with one electric-blue accent. Signature moves: a steps(1) jitter on hover, a
+marquee of services in massive type, and per-letter text reveals on scroll.
+Blunt and confident. Honor reduced motion.
 ```
 
-**Signature moves (drop into an existing page)**
+**Editorial, kinetic typography**
+
+```text
+Build an editorial magazine landing with AntiSlopUI. A huge serif display face
+paired with a mono caption face, a strict 12-column grid that breaks once in
+the hero. Signature moves: SplitText mask-line reveals, a pinned section where
+a headline scrubs through words as you scroll, and converging two-image
+parallax. Cream and ink with one red accent.
+```
+
+**Minimal Swiss studio**
+
+```text
+Build a minimal Swiss-style studio site with AntiSlopUI. Maximum whitespace, a
+single sans family, a strict grid, near-black on white, no accent color. Motion
+is restrained: one mask-line hero reveal, subtle image parallax, and a quiet
+magnetic CTA. Nothing decorative. Honor reduced motion.
+```
+
+**Cinematic luxury fashion**
+
+```text
+Build a cinematic luxury fashion lookbook with AntiSlopUI. Full-bleed imagery,
+slow elegant motion, thin uppercase type with wide letter-spacing. Signature
+moves: a scroll-driven hero video pinned for one viewport, image clip-path
+reveals, and a horizontal lookbook gallery. Charcoal and bone with gold
+hairlines. Easing signature: expo.out, slow and deliberate.
+```
+
+**3D / WebGL hero**
+
+```text
+Build an immersive product site with AntiSlopUI featuring a WebGL hero: use the
+water-ripple ping-pong shader pattern so the hero title distorts under the
+cursor, then flow into Lenis smooth scroll with depth-parallax sections. Deep
+navy with a cyan accent. Lazy-init the WebGL with IntersectionObserver and ship
+a reduced-motion static fallback.
+```
+
+**Cyberpunk terminal**
+
+```text
+Build a cyberpunk dark launch page with AntiSlopUI. Monospace type, scanline
+texture, neon on black (#05060a with acid-green and magenta). Signature moves:
+a ZProximity cipher that decrypts headings near the cursor, a glitch text
+flicker, and an audio-visualizer bar row in the nav. One or two loud moments,
+the rest quiet.
+```
+
+**Playful bento startup**
+
+```text
+Build a playful startup landing with AntiSlopUI using a bento-grid hero.
+Rounded cards, springy motion, a bright multi-accent palette on off-white.
+Signature moves: staggered bento reveals with elastic.out, a magnetic primary
+CTA, and a number-ticker stats row. Orchestrate with Motion variants.
+```
+
+**Personal portfolio (ochi spirit)**
+
+```text
+Build a personal portfolio with AntiSlopUI in the ochi.design spirit. Huge
+uppercase grotesk, a custom eye-follow cursor, and fill-from-bottom buttons.
+Signature moves: per-character hover reveals on project titles, a marquee
+banner, and a two-bar underline wipe on links. Near-black and cream with one
+orange accent.
+```
+
+**SaaS product landing**
+
+```text
+Build a modern SaaS product landing with AntiSlopUI. Clean and trustworthy, a
+geometric sans, soft off-white sections with a single indigo accent. Signature
+moves: whileInView reveals (once), a pinned feature section with a scrubbed
+product mock, and a subtle scroll progress bar. Calm and professional. Honor
+reduced motion.
+```
+
+**Scrollytelling brand story**
+
+```text
+Build a scrollytelling brand story with AntiSlopUI. Full-screen chapters pinned
+one at a time, each cross-fading into the next as you scroll, with a sticky nav
+that shifts theme per chapter. Signature moves: ScrollTrigger pinned scenes,
+SplitText line reveals per chapter, and a scroll-driven background color shift.
+Editorial serif, warm neutral palette.
+```
+
+**Immersive restaurant**
+
+```text
+Build an immersive restaurant site with AntiSlopUI. Warm and appetizing: a
+high-contrast serif, deep espresso and cream with a saffron accent. Signature
+moves: parallax dish photography, a marquee of the menu in big type, and a
+horizontal gallery of plates. Lenis smooth scroll, image clip-path reveals.
+```
+
+**Music / artist release**
+
+```text
+Build an immersive artist and album site with AntiSlopUI. Moody and full-bleed,
+condensed display type, near-black with a single hot-pink accent. Signature
+moves: a scroll-driven hero video, a ZProximity fill-text heading that lights up
+from the cursor, and a marquee of tour dates. One bold visual, rest quiet.
+```
+
+### Signature moves (drop into an existing page)
 
 ```text
 Add a GSAP SplitText hero where each line rises from behind a mask with
@@ -95,7 +229,7 @@ Drive the hero video frame by frame from scroll position, pinned, and add a
 two-bar underline wipe on the nav links.
 ```
 
-**Pull from real awwwards patterns**
+### Pull from real awwwards patterns
 
 ```text
 Use the converging two-image parallax and the sticker velocity-push patterns
@@ -107,7 +241,7 @@ Build the macOS-style dock nav with ZProximity: nearest icon scales and goes
 magnetic, neighbors repel, locked to the x axis.
 ```
 
-**Polish, audit, fix**
+### Polish, audit, fix
 
 ```text
 This hero feels flat and templated. Critique it against the AntiSlopUI
@@ -125,7 +259,7 @@ Convert this generic fade-up-everything page into something with intent: one
 signature move per section and a single consistent easing signature.
 ```
 
-**Direct the studio team**
+### Direct the studio team
 
 ```text
 Plan this build with the creative director first, then have the frontend
@@ -144,6 +278,8 @@ specialist for a magnetic dock nav. Keep the easing signature consistent.
 
 **One skill, `antislopui`**, a lean orchestrator with 16 grounded references:
 `setup`, `smooth-scroll`, `scroll-animation`, `motion-react`, `gsap-plugins`, `anime`, `text-effects`, `cursor-magnetic`, `zproximity`, `micro-interactions`, `page-transitions-preloader`, `component-libraries`, `effects-catalog`, `patterns-recipes`, `design-principles`, `agent-team`.
+
+**Four slash commands**: `/antislopui:define`, `/antislopui:plan`, `/antislopui:build`, `/antislopui:redesign`.
 
 **Eight specialist agents**, a studio team that builds and reviews in parallel:
 
