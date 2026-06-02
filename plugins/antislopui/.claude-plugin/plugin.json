@@ -1,0 +1,8 @@
+{
+  "name": "antislopui",
+  "version": "1.5.1",
+  "description": "Build interactive, immersive, awwwards-grade animated websites in React and Next.js: GSAP, Lenis, Motion (Framer Motion), Anime.js, and ZProximity. Smooth scroll, scroll reveals, parallax, scroll-driven video, custom cursors, magnetic and proximity effects, text reveals, page transitions, and an anti-slop design system. By brian (Ade Febrian).",
+  "author": {
+    "name": "brian (Ade Febrian)"
+  }
+}

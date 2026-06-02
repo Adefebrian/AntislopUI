@@ -1,0 +1,45 @@
+{
+  "name": "antislopui",
+  "version": "1.5.1",
+  "description": "Build interactive, immersive, awwwards-grade animated websites in React and Next.js. A Claude Code / Cowork plugin: GSAP, Lenis, Motion, Anime.js, ZProximity, an eight-agent studio team, and an anti-slop design system.",
+  "bin": {
+    "antislopui": "bin/cli.js"
+  },
+  "files": [
+    ".claude-plugin",
+    "plugins",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "cowork",
+    "animation",
+    "gsap",
+    "lenis",
+    "motion",
+    "framer-motion",
+    "anime.js",
+    "zproximity",
+    "parallax",
+    "awwwards",
+    "nextjs",
+    "react",
+    "anti-slop"
+  ],
+  "author": "brian (Ade Febrian) (https://github.com/Adefebrian)",
+  "license": "MIT",
+  "homepage": "https://github.com/Adefebrian/AntislopUI#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adefebrian/AntislopUI.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Adefebrian/AntislopUI/issues"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

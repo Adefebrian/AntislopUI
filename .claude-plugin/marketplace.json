@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "antislopui",
+  "version": "1.0.0",
+  "description": "AntiSlopUI: build interactive, immersive, awwwards-grade animated websites in React and Next.js. GSAP, Lenis, Motion, Anime.js, ZProximity, an eight-agent studio team, and an anti-slop design system.",
+  "owner": {
+    "name": "Adefebrian",
+    "email": "brian@jalgroup.id"
+  },
+  "plugins": [
+    {
+      "name": "antislopui",
+      "source": "./plugins/antislopui",
+      "description": "Build immersive, awwwards-grade animated React/Next.js sites: smooth scroll, scroll reveals, parallax, scroll-driven video, custom cursors, magnetic and proximity effects, text reveals, page transitions, plus an eight-agent studio team and an anti-slop design system. Grounded in the real GSAP, Lenis, Motion, Anime.js, and ZProximity docs.",
+      "author": {
+        "name": "brian (Ade Febrian)",
+        "email": "brian@jalgroup.id"
+      },
+      "homepage": "https://github.com/Adefebrian/AntislopUI",
+      "repository": "https://github.com/Adefebrian/AntislopUI",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "animation",
+        "gsap",
+        "scrolltrigger",
+        "lenis",
+        "motion",
+        "framer-motion",
+        "anime.js",
+        "zproximity",
+        "parallax",
+        "scroll",
+        "awwwards",
+        "nextjs",
+        "react",
+        "immersive",
+        "anti-slop"
+      ]
+    }
+  ]
+}

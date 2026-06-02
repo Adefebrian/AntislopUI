@@ -1,0 +1,15 @@
+name: Validate plugin
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validate JSON manifests and structure
+        run: |
+          node -e "['.claude-plugin/marketplace.json','plugins/antislopui/.claude-plugin/plugin.json','package.json'].forEach(f=>{JSON.parse(require('fs').readFileSync(f,'utf8'));console.log('OK JSON',f)})"
+          test -f plugins/antislopui/skills/antislopui/SKILL.md && echo "OK SKILL.md"
+          echo "agents: $(ls plugins/antislopui/agents/*.md | wc -l)"
